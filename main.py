@@ -1,4 +1,4 @@
-from pyscript import display
+from pyscript import display, document
 
 
 restaurant_name = '🍫The Chocolate Palace🍫' # string
@@ -24,3 +24,21 @@ display(f'{product_names[2]} {menu_prices[2]}', target='div4')
 display(f'{product_names[3]} {menu_prices[3]}', target='div5')
 display(f'{product_names[4]} {menu_prices[4]}', target='div6')
 
+def order_form(enter):
+    name = document.getElementById('inputName').value
+    address = document.getElementById('inputAddress').value
+    contact = document.getElementById('inputNumber').value
+    
+    message = f"""Order:\n
+    Name: {name}\t
+    Address: {address}\t
+    Contact Number: {contact}\t
+
+Receipt:\n
+Order for: {name}
+Address: {address}
+Contact No: {contact}
+Price: sum{menu_prices}
+"""
+
+    display(message, target="output_order")
