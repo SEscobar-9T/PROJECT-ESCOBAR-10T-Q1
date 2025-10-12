@@ -94,15 +94,65 @@
 <br />
 <br />
 
-    <div class="header" id="top"></div>
-    <div id="div1"></div>
-    <hr />
-
 <!-- menu -->
 
+<form>
+ <div class="container-mt-3">
+    <ul class="list-unstyled" id="product_names"></ul>
+        <ul class="list-unstyled" id="menu_prices">
+	    <div class="remember mb-3"> 
+	    	<h2><strong>Menu:</strong></h2>
+	        <div >
+	            <input type="checkbox" id="checkRemember">
+	            <label for="checkRemember">Hot Chocolate</label>
+				<br />
+				<hr>
+	            <input type="checkbox" id="checkRemember">
+	            <label for="checkRemember">Chocolate Cake</label>
+				<br />
+				<hr>
+	            <input type="checkbox" id="checkRemember">
+	            <label for="checkRemember">Chocolate Chip Cookies</label>
+				<br />
+				<hr>
+				      <input type="checkbox" id="checkRemember">
+	            <label for="checkRemember">Chocolate Milkshake</label>
+				<br />
+				<hr>
+				      <input type="checkbox" id="checkRemember">
+	            <label for="checkRemember">Waffles with Belgian Chocolate</label>
+				<br />
+				<hr>
 
+      <h2><strong>Customer Info:</strong></h2>
 
-     <div class="footer" id="bottom"></div>
+      <div class="name mb-3"> 
+	        <a>Name:</a>
+	        <input type="text" class="form-control" id="inputName" placeholder="Enter your NAME:">
+	    </div>
+
+      <div class="name mb-3"> 
+	        <a>Address:</a>
+	        <input type="text" class="form-control" id="inputAddress" placeholder="Enter your ADDRESS:">
+	    </div>
+
+      <div class="name mb-3"> 
+	        <a>Contact Number:</a>
+	        <input type="number" class="form-control" id="inputNumber" placeholder="Enter your PHONE NUMBER:">
+	    </div>
+
+          <button type="button" id="output_order" py-click="order_form">Create Order</button>
+        <br />
+        <br />
+	        </div>
+	    </div>
+    </div>
+    </ul>
+    <hr />
+  </form>
+   
+    <py-script src="main.py"></py-script>
+
    
     <py-script src="main.py"></py-script>
 
